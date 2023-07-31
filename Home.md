@@ -25,3 +25,8 @@ DocuSeal is an open-source platform that provides a secure and efficient solutio
 DocuSeal is designed to be easy to use, yet powerful enough to handle any document signing task. It's the perfect solution for businesses of all sizes, and because it's open-source, it's constantly improving and evolving.
 
 Thank you for your interest in DocuSeal. We're excited to see how you'll use this platform to streamline your document handling process. For more information, please visit our [website](https://www.docuseal.co/) or our [GitHub repository](https://github.com/docusealco/docuseal).
+
+## HOW TO
+### [Update DocuSeal App Installed Using the "Deploy to Heroku" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-to-Heroku%22-Button)
+### [Update DocuSeal App Installed Using the "Deploy on Railway" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-on-Railway%22-Button)
+### [Install without Docker (Ubuntu-Setup)](https://github.com/docusealco/docuseal/wiki/Ubuntu-Setup)

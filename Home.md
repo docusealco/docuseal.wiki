@@ -30,7 +30,7 @@ Thank you for your interest in DocuSeal. We're excited to see how you'll use thi
 ### [Update DocuSeal App Installed Using the "Deploy to Heroku" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-to-Heroku%22-Button)
 ### [Update DocuSeal App Installed Using the "Deploy on Railway" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-on-Railway%22-Button)
 ### [Update DocuSeal App Installed Using the "Deploy to Render" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-to-Render%22-Button)
-### [Update DocuSeal App Installed Using the "Deploy to DigitalOcean" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-on-Railway%22-Button)
+### [Update DocuSeal App Installed Using the "Deploy to DigitalOcean" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-to-DigitalOcean%22-Button/_edit)
 ### [Install without Docker (Ubuntu-Setup)](https://github.com/docusealco/docuseal/wiki/Ubuntu-Setup)
 ### [Configuring DocuSeal Behind an Existing Reverse Proxy (nginx)](https://github.com/docusealco/docuseal/wiki/Configuring-DocuSeal-Behind-an-Existing-Reverse-Proxy-(nginx))
 

@@ -27,6 +27,7 @@ DocuSeal is designed to be easy to use, yet powerful enough to handle any docume
 Thank you for your interest in DocuSeal. We're excited to see how you'll use this platform to streamline your document handling process. For more information, please visit our [website](https://www.docuseal.co/) or our [GitHub repository](https://github.com/docusealco/docuseal).
 
 ## HOW TO
+### [Update DocuSeal Docker Image to the Latest Version](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-Docker-Image-to-the-Latest-Version)
 ### [Update DocuSeal App Installed Using the "Deploy to Heroku" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-to-Heroku%22-Button)
 ### [Update DocuSeal App Installed Using the "Deploy on Railway" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-on-Railway%22-Button)
 ### [Update DocuSeal App Installed Using the "Deploy to Render" Button](https://github.com/docusealco/docuseal/wiki/How-to-Update-DocuSeal-App-Installed-Using-the-%22Deploy-to-Render%22-Button)

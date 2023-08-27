@@ -1,6 +1,9 @@
 **Step 1: Open the dashboard and select the deployed DocuSeal instance**
 
-To get started, access the dashboard by visiting the following link: `https://railway.app/dashboard`
+To get started, access the dashboard by visiting the following link: 
+```
+https://railway.app/dashboard
+```
 
 **Step 2: Go to the Deployment tab**
 

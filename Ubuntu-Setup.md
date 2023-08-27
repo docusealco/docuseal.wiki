@@ -1,8 +1,8 @@
 **Step 0: Before you Start make sure you have Ruby 3.2.2 and NodeJS 16 installed on your system**
 
-https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-ubuntu-22-04
+[How To Install Ruby on Rails with rbenv on Ubuntu 22.04](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-on-rails-with-rbenv-on-ubuntu-22-04)
 
-https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04
+[How To Install Node.js on Ubuntu 20.04](https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04)
 
 ```shell
 rbenv install 3.2.2

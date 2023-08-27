@@ -1,6 +1,9 @@
 **Step 1: Open the dashboard and select the deployed DocuSeal instance**
 
-To begin, go to the following link to access the dashboard: `https://dashboard.render.com/`
+To begin, go to the following link to access the dashboard: 
+```
+https://dashboard.render.com/
+```
 
 **Step 2: Click on the "Manual Deploy" drop-down menu**
 
